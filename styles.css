@@ -1,8 +1,157 @@
-/* CSS BY (add your name) */
+/* CSS BY (Linnea Mangan) */
+
 /* IMPORTED FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
 /* CSS RESET */
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
 /* ROOT VARIABLES */
+:root{
+    --mid-blue: #1f2a44;
+    --olive-green: #76885B;
+    --champagne-gold:#e5c185;
+    --linen: #f8f4ec;
+    --dk-charcoal: #2b2b2b;
+    --soft-white:#faf9f6;
+}
 /* GLOBAL STYLES (mobile first/small) */
+body{
+    font-family: 'Playfair Display';
+    background-color: #faf9f6;
+    color: #2b2b2b;
+    margin: 0 auto;
+    
+}
+
+header{
+    background-color: #1f2a44;
+    text-align: center;
+    padding:2em 1em;
+    color: var(--soft-white);
+}
+header img{
+    display: block;
+    margin: 0 auto;
+    width: 100px;
+}
+header h1{
+    font-size: 3em;
+    font-weight: bold;
+    margin-bottom: 0.5em
+}
+header p{
+    font-style: italic;
+    
+}
+nav{
+    background-color: #e5c185;
+    font-size: 1.5em;
+    text-align: center;
+}
+nav a{
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    color: #1f2a44;
+    padding: 0.5em;
+    font-weight: bold;
+}
+h2, h3{
+    font-size: 2em;
+}
+h3{
+    font-weight: bold;
+}
+
+#about{
+    
+    text-align: left;
+    padding: 1.5em;
+    margin: 0 auto;
+    border-bottom: 2px solid #e5c185;
+    
+}
+#about h2, #gallery h2{
+    /* font-size: 2em;*/
+    margin-bottom: 0.5em;
+}
+#offerings, #gallery{
+    padding: 1.5em;
+}
+#offerings h2{
+    margin-bottom: 0.7em;
+}
+.provisions, .experiences, .monthly{
+    background-color: #76885B;
+    color: #f8f4ec;
+    border-radius: 0.5em;
+    padding: 1em;
+    margin-bottom: 1em;
+    box-shadow: 1px 1px 5px#2b2b2b;
+}
+.provisions h3, .experiences h3, .monthly h3{
+    margin-bottom: 0.3em;
+}
+.provisions p, .experiences p, .monthly p, .monthly ul, #about p, #gallery p{
+    line-height: 1.5em;
+}
+.monthly ul{
+    list-style-type: disc;
+    padding-left: 1em;
+}
+
+#gallery{
+    display: grid;
+}
 /* MEDIA QUERY (medium) */
 /* MEDIA QUERY (large) */
 /* MEDIA QUERY (xl) */
