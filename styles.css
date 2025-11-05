@@ -69,44 +69,48 @@ body{
     background-color: #faf9f6;
     color: #2b2b2b;
     margin: 0 auto;
-    
+   
 }
 
 header{
     background-color: #1f2a44;
     text-align: center;
-    padding:2em 1em;
+    padding:2.5em 0.5em 1.5em;
     color: var(--soft-white);
+    padding-top: 0.8em;
 }
 header img{
-    display: block;
-    margin: 0 auto;
-    width: 100px;
+    margin-bottom: 1em;
+    width: 120px;
 }
 header h1{
-    font-size: 3em;
+    font-size: 2.5em;
     font-weight: bold;
     margin-bottom: 0.5em
 }
 header p{
     font-style: italic;
+    font-size: 0.8em;
     
 }
 nav{
     background-color: #e5c185;
-    font-size: 1.5em;
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    font-weight: bold;
+    
 }
 nav a{
-    display: inline-block;
     text-decoration: none;
-    text-align: center;
     color: #1f2a44;
     padding: 0.5em;
-    font-weight: bold;
+    
 }
-h2, h3{
-    font-size: 2em;
+h2{
+   color: #1f2a44; 
+   
+   font-size: 1.5em;
 }
 h3{
     font-weight: bold;
@@ -118,7 +122,7 @@ h3{
     padding: 1.5em;
     margin: 0 auto;
     border-bottom: 2px solid #e5c185;
-    
+    padding-top: 3em;
 }
 #about h2, #gallery h2{
     /* font-size: 2em;*/
@@ -140,6 +144,7 @@ h3{
 }
 .provisions h3, .experiences h3, .monthly h3{
     margin-bottom: 0.3em;
+    font-size: 1.15em;
 }
 .provisions p, .experiences p, .monthly p, .monthly ul, #about p, #gallery p{
     line-height: 1.5em;
@@ -150,8 +155,102 @@ h3{
 }
 
 #gallery{
-    display: grid;
+    margin-bottom: 1.5em;
+    
 }
+#gallery p{
+    margin-bottom: 1em;
+}
+.tomatoes, .olive, .table, .plating, .basket{
+  
+    border-radius: 5px;
+    box-shadow: 2px 1px 5px#2b2b2b;
+    overflow: hidden;
+    margin-bottom: 1em;
+}
+#gallery img{
+    display: block;
+    width: 100%;
+}
+#gallery div p{
+    font-style: italic;
+    padding: 0.5em;
+    text-align: center;
+}
+#gallery a{
+    background-color: #76885B;
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: var(--linen);
+    font-weight: bold;
+    border-radius: 5px;
+    text-align: center;
+    padding: 0.7em;
+}
+footer{
+    text-align: center;
+    background-color: #1f2a44;
+    padding: 3em;
+    color: var(--linen);
+    
+}
+footer p{
+    padding: 0.3em;
+    
+}
+.email{
+    color: #e5c185;
+    font-weight: bold;
+    margin-bottom: 2.5em;
+}
+.media{
+    color: #e5c185;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    
+}
+
 /* MEDIA QUERY (medium) */
+@media screen and (min-width:600px) {
+   
+    #offerings{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5em;
+    }
+     #offerings h2{
+        grid-column: 1/-1;
+        
+    }
+    #offerings .monthly{
+        grid-column: 1/-1;
+    }
+
+    #gallery div{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1em;
+    }
+    
+
+    
+}
 /* MEDIA QUERY (large) */
+@media screen and (min-width:900px) {
+    #gallery div{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1em;
+    }
+    
+}
 /* MEDIA QUERY (xl) */
+@media screen and (min-width:1200px) {
+    #gallery div{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        gap: 1em;
+    }
+}
